@@ -1,4 +1,4 @@
-## Sunday, 11 October 2015 from 1:30 (for 2pm start) Innovation Hub, FNCCI.
+## Sunday, 13 September 2015 from 1:30 (for 2pm start) Innovation Hub, FNCCI.
 
 Big thanks to the awesome crew [@AmericanSpaces](https://twitter.com/AmericanSpaces) for providing venue for RoRH this month.
 
