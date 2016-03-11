@@ -8,4 +8,4 @@
 
 2. Scaling CI with Docker @ Cloudfactory by Bikash Kaji Basukala  
   [@kajisaap](https://twitter.com/kajisaap)  
-  [Slides Scaling CI with Docker @ Cloudfactory](https://docs.google.com/presentation/d/1IyQmKLfdgP9Ktqzg9ApaFKlurGLSJHGVRwtn43qCmQk/pub?start=false&loop=false&delayms=3000#slide=id.p20)
+  [Slides for Scaling CI with Docker @ Cloudfactory](https://docs.google.com/presentation/d/1IyQmKLfdgP9Ktqzg9ApaFKlurGLSJHGVRwtn43qCmQk/pub?start=false&loop=false&delayms=3000#slide=id.p20)
