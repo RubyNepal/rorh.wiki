@@ -2,7 +2,7 @@
 **Venue: Innovation Hub, FNCCI provided by [@AmericanSpaces](https://twitter.com/AmericanSpaces)**
 
 ##Presentations
-* Enjoying career as a software developer by Ludwine Probst  
+*  Tech in France and meeting developers in Asia by Ludwine Probst  
   [@nivdul ](https://twitter.com/nivdul)  
 
 * Test Driven Development by Ganesh Kunwar  
