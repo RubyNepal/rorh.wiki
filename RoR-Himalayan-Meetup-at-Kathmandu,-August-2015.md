@@ -1,7 +1,7 @@
 ## Aug 9, 2015 · 1:30 PM
 **Venue: Innovation Hub, FNCCI provided by [@AmericanSpaces](https://twitter.com/AmericanSpaces)**
 
-###Presentations###
+## Presentations
 * Opening note by Saroj Maharjan:    
   [@zoraslapen](https://twitter.com/zoraslapen)  
   [https://speakerdeck.com/zoras/ruby-and-rails-meetup-nepal](https://speakerdeck.com/zoras/ruby-and-rails-meetup-nepal)
