@@ -8,3 +8,9 @@ Ruby and Rails Meetups at Kathmandu
 
 ## 2016
 * [[RoR Himalayan Meetup at Kathmandu, January 2016]]
+
+## 2017
+* [[RoR Himalayan Meetup at Kathmandu, September 2017]]
+
+## 2018
+* [[RoR Himalayan Meetup at Kathmandu, January 2018]]
