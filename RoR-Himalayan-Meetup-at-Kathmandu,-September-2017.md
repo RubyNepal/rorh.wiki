@@ -13,3 +13,7 @@
   [Slides for Lightweight apps with Sinatra](https://docs.google.com/presentation/d/1IDHtzAB3tMowoMpm2drWHIICxoQ22jpGxZUREfEukZk/edit#slide=id.p)   
    [Video]()   
    [DevelopersNepal.tv](https://beta.developersnepal.tv/videos/44)
+
+3. Q&A session with Kapil Raj Nakhwa and Saroj Maharjan   
+  [@xecutioner303](https://twitter.com/xecutioner303)  
+  [@zoraslapen](https://twitter.com/zoraslapen)   
