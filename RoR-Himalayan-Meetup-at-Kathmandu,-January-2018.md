@@ -1,5 +1,5 @@
 ## Jan 14, 2018 · 2:00 PM
-**Venue: [Codyssey Web Nepa](https://codysseynepal.com/)**   
+**Venue: [Codyssey Web Nepal](https://codysseynepal.com/)**   
 
 ## Presentations:
 1. Kafka with Rails by Sujit Shakya   
