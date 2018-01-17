@@ -10,5 +10,5 @@
 
 2. Docker and Docker Compose for Developers by Milan Thapa   
   [@thapakazi_](https://twitter.com/thapakazi_)  
-  Slides  
+  [Slides for Docker and Docker Compose for Developers](http://bit.ly/docker-compose_for_devs)  
   Video   
