@@ -1,5 +1,8 @@
 ## Jan 14, 2018 · 2:00 PM
 **Venue: [Codyssey Web Nepal](https://codysseynepal.com/)**   
+*Host: [Saroj Maharjan](https://twitter.com/zoraslapen)*
+
+## [Pictures from the event](https://photos.app.goo.gl/h5ekDEBCSwCrzDKI2)
 
 ## Presentations:
 1. Kafka with Rails by Sujit Shakya   
