@@ -4,7 +4,7 @@
 ## Presentations:
 1. Secrets behind writing specs by Er. Chandra Mohan Thakur
    [@cmthakur1986](https://twitter.com/cmthakur1986)  
-   [Slides for Secrets behind writing specs](https://www.slideshare.net/secret/a2iLIUjuG29GLF)
+   [Slides for Secrets behind writing specs](https://www.slideshare.net/secret/a2iLIUjuG29GLF)    
    [Video](https://www.youtube.com/watch?v=ZUFtLuvxHE4)   
    [DevelopersNepal.tv](https://beta.developersnepal.tv/videos/43)
 
