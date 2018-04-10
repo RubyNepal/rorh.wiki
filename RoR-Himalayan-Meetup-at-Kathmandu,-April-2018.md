@@ -12,7 +12,7 @@
 
 
 2. Introducing Elasticsearch in Rails using Searchkick gem by Bibek Khadka   
-  [@bbk_khadka](https://twitter.com/bbk_khadka)  
+  [@bbk_khadka]()  
   [Slides ]()  
   [Video]()
 
