@@ -7,7 +7,7 @@
 ## Presentations:
 1. Single Page Application with Vue.js and Rails by Rabin Gaire   
    [@rabingaire](https://twitter.com/rabingaire)  
-   [Slides]()   
+   [Slides](https://www.slideshare.net/RabinGaire/vuerails)   
    [Video]()
 
 
