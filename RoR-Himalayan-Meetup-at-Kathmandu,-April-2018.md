@@ -1,6 +1,7 @@
 ## April 8, 2018 · 11:00 AM
-**Venue: []()**   
-*Host: []()*
+**Venue: []()**  NCIT, Balkumari Lalitpur 
+
+**Host: []()**
 
 ## [Pictures from the event]()
 
