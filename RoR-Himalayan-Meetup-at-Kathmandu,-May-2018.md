@@ -1,4 +1,4 @@
-## May 12, 2018 · 11:00 AM
+## May 13, 2018 · 11:00 AM
 **Venue: [CloudFactory](http://www.cloudfactory.com/)**
 
 **Host: []()**
