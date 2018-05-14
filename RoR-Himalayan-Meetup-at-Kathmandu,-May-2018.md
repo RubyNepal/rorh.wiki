@@ -1,7 +1,7 @@
 ## May 13, 2018 · 11:00 AM
 **Venue: [CloudFactory](http://www.cloudfactory.com/)**
 
-**Host: []()**
+*Host: [Saroj Maharjan](https://twitter.com/zoraslapen)*
 
 ## Presentations:
 1. Parallel Tests with Docker by Rohit Joshi   
