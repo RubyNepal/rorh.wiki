@@ -20,6 +20,6 @@
   [Video]()
 
 4. Integrating Braintree and Rails  by Prativa Pokhrel   
-  [Twitter](prativa_p2)  
+  [Twitter](https://twitter.com/prativa_p2)  
   [Slides ](https://docs.google.com/presentation/d/1iLAiAJ_1zFKx6rLTuhC2OEJI8lnqYYmrx7PnaW4Thvg/edit#slide=id.g38da470963_0_268)  
   [Video]()
