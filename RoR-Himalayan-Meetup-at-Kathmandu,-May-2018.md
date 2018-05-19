@@ -3,6 +3,8 @@
 
 *Host: [Saroj Maharjan](https://twitter.com/zoraslapen)*
 
+## [Pictures from the event](https://www.meetup.com/Nepal-Ruby-Users-Group/photos/28864875/)
+
 ## Presentations:
 1. Parallel Tests with Docker by Rohit Joshi   
    [@roxxypoxxy](https://twitter.com/roxxypoxxy)  
