@@ -24,5 +24,5 @@
 4. A common code between web and mobile by Suyog KC      
   [@suyogkrazz](https://twitter.com/suyogkrazz)    
   [Slides]()    
-  [Code](https://github.com/suyogkrazz/railsreacttalk)    
+  [Demo/Code](https://github.com/suyogkrazz/railsreacttalk)    
   [Video](https://www.youtube.com/watch?v=eVQQ2AAzp0Y&index=3&list=PLg3mQu9T3dCB0qcyMyMjSFq006C0Q4Ztd)    
