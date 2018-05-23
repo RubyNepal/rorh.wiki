@@ -13,7 +13,7 @@
    Video
 
 2. Learning from a postmortem as a developer by Pratik Ghimire   
-  [Twitter]()  
+  Twitter  
   [Slides ](https://docs.google.com/presentation/d/1jD789KFA7_yyFRZSMyQSIZLtVVNp3mukSLwlqyxziOU/edit?copiedFromTrash#slide=id.p3)  
   Video
 
@@ -23,6 +23,6 @@
   Video
 
 4. Integrating Braintree and Rails  by Prativa Pokhrel   
-  [Twitter](https://twitter.com/prativa_p2)  
+  [@prativa_p2](https://twitter.com/prativa_p2)  
   [Slides ](https://docs.google.com/presentation/d/1iLAiAJ_1zFKx6rLTuhC2OEJI8lnqYYmrx7PnaW4Thvg/edit#slide=id.g38da470963_0_268)  
   Video
