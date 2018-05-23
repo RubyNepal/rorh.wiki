@@ -9,7 +9,7 @@
 1. Parallel Tests with Docker by Rohit Joshi   
    [@roxxypoxxy](https://twitter.com/roxxypoxxy)  
    [Slides](https://docs.google.com/presentation/d/15GvuyRnrS7yZ2DmAP9BbhWSiZ85PCMoUXPicz64UaXE/edit#slide=id.gcb9a0b074_1_0)   
-   [Demo/Code](https://github.com/RohitRox/docker-rails-parallel-tests)
+   [Demo/Code](https://github.com/RohitRox/docker-rails-parallel-tests)    
    Video
 
 2. Learning from a postmortem as a developer by Pratik Ghimire   
