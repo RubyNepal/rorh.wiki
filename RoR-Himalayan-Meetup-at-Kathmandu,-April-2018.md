@@ -7,7 +7,7 @@
 
 ## Presentations:
 1. History of RubyNepal by Saroj Maharjan    
-   [@zoraslapen](https://twitter.com/zoraslapen)
+   [@zoraslapen](https://twitter.com/zoraslapen)    
    [Video](https://www.youtube.com/watch?v=p6nTzC9zcr0&list=PLg3mQu9T3dCB0qcyMyMjSFq006C0Q4Ztd&index=5)    
 
 2. Single Page Application with Vue.js and Rails by Rabin Gaire   
