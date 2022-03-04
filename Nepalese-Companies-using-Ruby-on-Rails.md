@@ -1,5 +1,5 @@
 ## Kathmandu
-* []()
+* [Mero Adda](https://meroadda.com/#/), 5 rails developers
 
 ## Lalitpur (Patan)
 * [CloudFactory](https://cloudfactory.com/), 20-40 rails developers
